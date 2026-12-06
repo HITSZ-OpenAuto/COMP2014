@@ -16,40 +16,23 @@
 <!-- TOML-LECTURERS: part="items" -->
 - 王焦乐
   <!-- TOML-ITEM: id="review-王焦乐-1" -->
-  - 授课风格：PPT + 课堂上使用 VSCode 演示代码。
+  - 授课风格：PPT + 课堂上使用 VSCode 演示代码
   - 听课建议：由于课后会发PPT，因此只需在课后按照PPT中的内容上网搜索相关资料即可。
-  - 老师语录：“C++ 本是一个工具，你为什么要像准备一门考试一样地学习它呢？”
-    > 文 / 佚名，2023-11
+  - `C++` 本是一个工具，你为什么要像准备一门考试一样地学习它呢？
   <!-- TOML-ITEM: id="review-王焦乐-2" -->
   - 就课程本身而言，王老师讲解清晰，默认学生拥有 C 语言基础，《高级语言程序设计》中讲解过的内容不再讲解。
     > 文 / [BCC](https://github.com/BCCHIT)，2026-11
 
-## 在线资源
-<!-- TOML-SECTION: title="在线资源" -->
+## 网络资源
+<!-- TOML-SECTION: title="网络资源" -->
 
-<!-- TOML-ITEM: id="item-在线资源-1" -->
+<!-- TOML-ITEM: id="item-网络资源-1" -->
 
-- [Cherno 的 cpp 系列](https://www.youtube.com/@TheCherno)：Youtube 优质 C++ 入门教程
-- [Cherno CPP 笔记](https://github.com/Nagi-ovo/Cherno-CPP-Notes)：GitHub 上的 Cherno 课程配套笔记
-- [微软官方 Modern CPP 教程](https://learn.microsoft.com/zh-cn/cpp/cpp/welcome-back-to-cpp-modern-cpp)：权威的 Modern C++ 查阅文档
-- [现代 C++ 教程：高速上手 C++ 11/14/17/20](https://changkun.de/modern-cpp/zh-cn/00-preface/)：系统学习现代 C++ 特性的开源书籍
-- [cppreference](https://zh.cppreference.com/w/%E9%A6%96%E9%A1%B5)：C++ 标准库参考手册（硬核查询用）
-- [mq白](https://github.com/Mq-b)：优质 C++ 学习资源博主
-
-## 作业与实验
-<!-- TOML-SECTION: title="作业与实验" -->
-
-<!-- TOML-ITEM: id="item-作业与实验-1" -->
-
-作业都非常简单，~~尤其是有了 AI 的帮助后~~，即给出几个任务写出对应的程序，然后在作业中展示代码和运行结果即可。
-
-实验则相对麻烦，每次会给一个内容较多的任务，在一两个星期内完成。然而每次实验课都要在机房坐一个下午（很多人不会去或者中途润），并且会考勤。
-
-虽然每次实验任务都是大工程，然而无论是高级语言程序设计还是这门课都没有教大家使用**多文件**。
-有兴趣的朋友建议自己学习一下，这样可以让代码更加清晰，也更加符合工程化的思想。
-
-- [longlin 的 cpp 实验仓库](https://github.com/longlin10086/HITSZ-cppLab)
-- [Maxwell Jay/CppLab_2023](https://github.com/MaxwellJay256/CppLab_2023)
+- [Cherno 的 cpp 系列](https://www.youtube.com/@TheCherno)
+- [微软官方 Modern CPP 教程](https://learn.microsoft.com/zh-cn/cpp/cpp/welcome-back-to-cpp-modern-cpp)
+- [现代 C++ 教程：高速上手 C++ 11/14/17/20](https://changkun.de/modern-cpp/zh-cn/00-preface/)
+- [cppreference](https://zh.cppreference.com/w/%E9%A6%96%E9%A1%B5)
+- [mq白](https://github.com/Mq-b)
 
 ## 关于考试
 <!-- TOML-SECTION: title="关于考试" -->
@@ -66,6 +49,21 @@
 - 重复手写极长变量名
 - ……
 
+## 作业与实验
+<!-- TOML-SECTION: title="作业与实验" -->
+
+<!-- TOML-ITEM: id="item-作业与实验-1" -->
+
+作业都非常简单，~~尤其是有了 AI 的帮助后~~，即给出几个任务写出对应的程序，然后在作业中展示代码和运行结果即可。
+
+实验则相对麻烦，每次会给一个内容较多的任务，在一两个星期内完成。然而每次实验课都要在机房坐一个下午（很多人不会去或者中途润），并且会考勤。
+
+虽然每次实验任务都是大工程，然而无论是高级语言程序设计还是这门课都没有教大家使用**多文件**。
+有兴趣的朋友建议自己学习一下，这样可以让代码更加清晰，也更加符合工程化的思想。
+
+- [longlin 的 cpp 实验仓库](https://github.com/longlin10086/HITSZ-cppLab)
+- [Maxwell Jay/CppLab_2023](https://github.com/MaxwellJay256/CppLab_2023)
+
 ## 学习建议
 <!-- TOML-SECTION: title="学习建议" -->
 
@@ -75,7 +73,7 @@
 
 下面提供我个人的 cpp 学习路线，以供参考：
 - 通过 [Cherno 的cpp系列](https://www.youtube.com/@TheCherno) 了解 cpp 入门知识，GitHub 上也有相应的 [笔记](https://github.com/Nagi-ovo/Cherno-CPP-Notes)。
-- 当某一环节十分不清楚时，优先在 [微软官方Morden CPP教程](https://learn.microsoft.com/zh-cn/cpp/cpp/welcome-back-to-cpp-modern-cpp) 对相应知识点进行查找。
+- 当某一环节十分不清楚时，优先在 [微软官方Modern CPP教程](https://learn.microsoft.com/zh-cn/cpp/cpp/welcome-back-to-cpp-modern-cpp) 对相应知识点进行查找。
 - 如果微软官方文档仍然含糊其辞，表述不清，那就上 **知乎** 搜索相关问题，寻找相关优质回答。
 - 如果上述所有方式都不能找到相关解答，只能硬啃 [cppreference](https://zh.cppreference.com/w/%E9%A6%96%E9%A1%B5)，或者在 **Google** 关键词搜索一条条查看了。
 
@@ -85,7 +83,7 @@
 
 最后，多看看别人的优质代码，同样的功能，别人是怎么优雅实现的，如此这般你的代码水平才会有所提升。
 
-> 文 / [longlin](https://github.com/longlin10086)，2023-11
+> 文 / [longlin li](https://github.com/longlin10086)，2023-11
 
 <!-- TOML-ITEM: id="item-学习建议-2" -->
 
